@@ -1,2 +1,23 @@
 # cafe-website
-A simple Cafe Website built using HTML to showcase cafe information, menu items, special offers, and customer reviews.
+Butterfly's Cafe ☕
+
+A simple cafe website created using HTML. It includes cafe details, special items, images, and customer reviews.
+
+Technologies
+
+- HTML
+
+Features
+
+- Cafe introduction
+- Special menu
+- Customer reviews
+- Cafe images
+
+How to Run
+
+Open "index.html" in your browser.
+
+Author
+
+Mahesh
