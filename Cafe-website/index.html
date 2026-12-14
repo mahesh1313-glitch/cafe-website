@@ -1,208 +1,175 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Butterfly's Cafe</title>
 
-    <style>
-        body {
-            background-color: #F2F1EE;
-            font-family: system-ui, sans-serif;
-            margin: 30px;
-            line-height: 1.6;
-        }
-
-        h1 {
-            text-align: center;
-            font-size: 50px;
-        }
-
-        h2 {
-            font-size: 30px;
-            letter-spacing: -1px;
-        }
-
-        header p {
-            text-align: center;
-            color: gray;
-        }
-
-        img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 12px;
-        }
-
-        blockquote {
-            background-color: white;
-            border-radius: 20px;
-            padding: 20px 24px;
-            margin: 16px 0;
-            font-size: 20px;
-        }
-
-        mark {
-            background-color: #FFE8D6;
-        }
-
-        footer {
-            text-align: center;
-            color: gray;
-            margin-top: 40px;
-        }
-
-        table {
-            background-color: white;
-            width: 100%;
-            border-collapse: collapse;
-            text-align: left;
-        }
-
-        th, td {
-            padding: 12px 16px;
-            text-align: left;
-            border-bottom: 1px solid #EEEEEE;
-        }
-
-        th {
-            color: gray;
-            font-weight: normal;
-        }
-
-        dt {
-            font-weight: bold;
-        }
-
-        a {
-            color: #E8590C;
-            font-weight: bold;
-        }
-
-    </style>
-
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Header -->
     <header>
-
-        <h1>Butterfly's Cafe 🦋</h1>
-
-        <p>Fresh coffee, tasty cookies and creamy milkshakes</p>
-        <p>
-        <a href="#menu">Menu</a></p>
+        <div id="hero">
+            <h1>Butterfly's Cafe 🦋</h1>
+            <p class="tagline">
+                Fresh coffee, warm croissants, and the best pancakes in town.
+            </p>
+            <p><a href="#menu">See the menu</a></p>
+        </div>
     </header>
 
+    <!-- Main Content -->
     <main>
 
+        <!-- Card 1: Our Story -->
         <section>
-            <h2>Our Story</h2>
+            <div class="card" id="story">
 
-            <p>
-                Butterfly's Cafe started in 2024 with just one
-                coffee machine and a big dream.
-            </p>
+                <h2>Our Story</h2>
 
-            <p>
-                Today, we bring people together with delicious coffee,
-                tasty treats, and refreshing drinks.
-                Our goal is to serve happiness with every cup!
-            </p>
+                <p>
+                    Butterfly's Cafe started in 2024 with just one
+                    coffee machine and a big dream.
+                </p>
 
-            <img src="/images/coffeeshop.jpg"
-                 alt="Our cafe with wooden tables"
-                 width="900">
+                <p>
+                    Today, we bring people together with delicious coffee,
+                    tasty treats, and refreshing drinks.
+                    Our goal is to serve happiness with every cup!
+                </p>
+
+                <img src="/images/coffeeshop.jpg"
+                     alt="Our cafe with wooden tables"
+                     width="900">
+
+            </div>
         </section>
 
+        <!-- Card 2: Today's Specials -->
         <section>
-            <h2>Today's Specials</h2>
+            <div class="card" id="specials">
 
-            <p>
-                <strong>Cookie Stack</strong> with maple syrup.
-                Was <del>299</del>, now only <ins>199</ins>!
-            </p>
+                <h2>Today's Specials</h2>
 
-            <p>
-                Try our <mark>new</mark>
-                <em>cherry croissant</em>.
-                It sells out fast.
-            </p>
+                <p>
+                    <strong>Cookie Stack</strong> with maple syrup.
+                    Was <del>299</del>, now only <ins>199</ins>!
+                </p>
+
+                <p>
+                    Try our <mark>new</mark>
+                    <em>cherry croissant</em>.
+                    It sells out fast.
+                </p>
+
+            </div>
         </section>
 
+        <!-- Card 3: Menu -->
         <section>
-            <h2 id="menu">Menu</h2>
+            <div class="card">
 
-            <p>
-                <img src="/images/croissant.jpg" alt="Croissant" height="120" style="border-radius:16px;">
-                <img src="/images/sandwich.jpg" alt="Sandwich" height="120" style="border-radius:16px;">
-                <img src="/images/popsicle.jpg" alt="Popsicle" height="120" style="border-radius:16px;">
-            </p>
+                <h2 id="menu">Menu</h2>
+                <div class="menu-images">
+                    <img src="/images/croissant.jpg" alt="Croissant">
+                    <img src="/images/sandwich.jpg" alt="Sandwich">
+                    <img src="/images/popsicle.jpg" alt="Popsicle">
+                </div>
 
-            <table>
-                <tr>
-                    <th>Items</th>
-                    <th>Price</th>
-                </tr>
-                <tr>
-                    <td>Espresso</td>
-                    <td>$3</td>
-                </tr>
-                <tr>
-                    <td>Cappuccino</td>
-                    <td>$4</td>
-                </tr>
-                <tr>
-                    <td>Croissant</td>
-                    <td>$3</td>
-                </tr>
-                <tr>
-                    <td>Pancake stack</td>
-                    <td>$8</td>
-                </tr>
-                <tr>
-                    <td>Cherry croissant</td>
-                    <td>$4</td>
-                </tr>
-            </table>
+                <br>
+                <table>
+                    <tr>
+                        <th>Items</th>
+                        <th>Price</th>
+                    </tr>
+
+                    <tr>
+                        <td>Espresso</td>
+                        <td>$3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cappuccino</td>
+                        <td>$4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Croissant</td>
+                        <td>$3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pancake stack</td>
+                        <td>$8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cherry croissant</td>
+                        <td>$4</td>
+                    </tr>
+                </table>
+
+            </div>
         </section>
 
+        <!-- Card 4: Guest Reviews -->
         <section>
-            <h2>Guest Reviews</h2>
+            <div class="card">
 
-            <blockquote>
-                "The best cookies I have ever had.
-                I come back every Sunday!"
-            </blockquote>
+                <h2>Guest Reviews</h2>
 
-            <p>Sam, from <cite>The Food Blog</cite></p>
+                <blockquote>
+                    "The best cookies I have ever had.
+                    I come back every Sunday!"
+                </blockquote>
 
-            <blockquote>
-                "Amazing ambiance!"
-            </blockquote>
+                <p>Sam, from <cite>The Food Blog</cite></p>
 
-            <p>Mahi, from <cite>Hyderabad</cite></p>
+                <blockquote>
+                    "Amazing ambiance!"
+                </blockquote>
+
+                <p>Mahi, from <cite>Hyderabad</cite></p>
+
+            </div>
         </section>
 
+        <!-- Card 5: Opening Hours -->
         <section>
-            <h2 id="hours">Opening Hours</h2>
+            <div class="card">
 
-            <dl>
-                <dt>Monday to Friday</dt>
-                <dd>7:00 to 18:00</dd>
-                <dt>Saturday and Sunday</dt>
-                <dd>8:00 to 22:00</dd>
-            </dl>
+                <h2 id="hours">Opening Hours</h2>
 
-            <p>
-                Follow on
-                <a href="https://www.instagram.com" target="_blank">Instagram</a>
-            </p>
+                <dl>
+                    <dt>Monday to Friday</dt>
+                    <dd>7:00 to 18:00</dd>
+
+                    <dt>Saturday and Sunday</dt>
+                    <dd>8:00 to 22:00</dd>
+                </dl>
+
+                <p>
+                    Follow on
+                    <a href="https://www.instagram.com"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </p>
+
+            </div>
         </section>
 
     </main>
 
+    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Butterfly's Cafe. All rights reserved.</p>
     </footer>
