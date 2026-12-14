@@ -4,7 +4,7 @@ A simple cafe website created using HTML. It includes cafe details, special item
 
 Technologies
 
-- HTML -CSS
+-HTML -CSS
 
 Features
 
